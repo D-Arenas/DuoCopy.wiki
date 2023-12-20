@@ -1,2 +1,6 @@
-[Definition of the views](definition_views)
-[User Histories](User_Histories)
+# DuoCopy Project
+
+## Preliminaries
+
+- [Definition of the views](definition_views)
+- [User Histories](User_Histories)
